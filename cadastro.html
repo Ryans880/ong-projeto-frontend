@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nome da ONG Fictícia | Cadastro</title> 
+    <link rel="stylesheet" href="css/style.css"> 
+</head>
+<body>
+    <header>
+        <h1>Nome da ONG Fictícia - Por um Futuro Melhor</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="projetos.html">Projetos Sociais</a></li>
+                <li><a href="cadastro.html">Quero Ajudar (Cadastro)</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section id="formulario-cadastro">
+            <h2>Seja um Voluntário ou Doador!</h2> 
+            
+            <p>Preencha o formulário abaixo com seus **dados fictícios** para se juntar à nossa causa. Todos os campos com * são obrigatórios.</p>
+
+            <form action="#" method="POST"> 
+                
+                <fieldset>
+                    <legend>Dados Pessoais *</legend>
+                    
+                    <label for="nome">Nome Completo:</label>
+                    <input type="text" id="nome" name="nome" placeholder="Nome Fictício Completo" required minlength="5">
+                    
+                    <label for="email">E-mail:</label>
+                    <input type="email" id="email" name="email" placeholder="seu.email.teste@exemplo.com" required>
+
+                    <label for="dataNasc">Data de Nascimento:</label>
+                    <input type="date" id="dataNasc" name="dataNasc" required>
+
+                    <label for="cpf">CPF:</label>
+                    <input type="text" id="cpf" name="cpf" placeholder="000.000.000-00" 
+                           pattern="\d{3}\.\d{3}\.\d{3}-\d{2}" title="O CPF deve estar no formato 000.000.000-00" required>
+
+                    <label for="telefone">Telefone:</label>
+                    <input type="tel" id="telefone" name="telefone" placeholder="(XX) XXXXX-XXXX" 
+                           pattern="^\(\d{2}\) \d{4,5}-\d{4}$" title="O telefone deve estar no formato (XX) XXXXX-XXXX" required>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Endereço *</legend>
+
+                    <label for="endereco">Endereço:</label>
+                    <input type="text" id="endereco" name="endereco" placeholder="Rua Fictícia, Número e Bairro" required>
+
+                    <label for="cep">CEP:</label>
+                    <input type="text" id="cep" name="cep" placeholder="00000-000" 
+                           pattern="\d{5}-\d{3}" title="O CEP deve estar no formato 00000-000" required>
+
+                    <label for="cidade">Cidade:</label>
+                    <input type="text" id="cidade" name="cidade" placeholder="Cidade Teste" required>
+
+                    <label for="estado">Estado:</label>
+                    <select id="estado" name="estado" required>
+                        <option value="" disabled selected>Selecione seu Estado</option>
+                        <option value="AC">Acre</option>
+                        <option value="AL">Alagoas</option>
+                        <option value="AP">Amapá</option>
+                        <option value="AM">Amazonas</option>
+                        <option value="BA">Bahia</option>
+                        <option value="CE">Ceará</option>
+                        <option value="DF">Distrito Federal</option>
+                        <option value="ES">Espírito Santo</option>
+                        <option value="GO">Goiás</option>
+                        <option value="MA">Maranhão</option>
+                        <option value="MT">Mato Grosso</option>
+                        <option value="MS">Mato Grosso do Sul</option>
+                        <option value="MG">Minas Gerais</option>
+                        <option value="PA">Pará</option>
+                        <option value="PB">Paraíba</option>
+                        <option value="PR">Paraná</option>
+                        <option value="PE">Pernambuco</option>
+                        <option value="PI">Piauí</option>
+                        <option value="RJ">Rio de Janeiro</option>
+                        <option value="RN">Rio Grande do Norte</option>
+                        <option value="RS">Rio Grande do Sul</option>
+                        <option value="RO">Rondônia</option>
+                        <option value="RR">Roraima</option>
+                        <option value="SC">Santa Catarina</option>
+                        <option value="SP">São Paulo</option>
+                        <option value="SE">Sergipe</option>
+                        <option value="TO">Tocantins</option>
+                    </select>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Interesses</legend>
+
+                    <p>O que você gostaria de fazer? (Marque uma ou mais opções)</p>
+                    <input type="checkbox" id="voluntario" name="interesse" value="voluntario">
+                    <label for="voluntario">Ser Voluntário</label><br>
+                    
+                    <input type="checkbox" id="doador" name="interesse" value="doador">
+                    <label for="doador">Ser Doador Recorrente</label>
+                </fieldset>
+
+                <div class="botoes-form">
+                    <button type="submit">Cadastrar</button>
+                    <button type="reset">Limpar Formulário</button>
+                </div>
+                
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Nome da ONG Fictícia. Todos os direitos reservados.</p>
+        <p>Desenvolvido com fundamentos de Front-End para Web.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
